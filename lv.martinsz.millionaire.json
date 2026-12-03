@@ -5,7 +5,6 @@
     "sdk": "org.gnome.Sdk",
     "command": "millionaire",
     "finish-args": [
-        "--share=network",
         "--share=ipc",
         "--device=dri",
         "--socket=wayland",
